@@ -1,0 +1,26 @@
+[
+    {
+        "id": "KB001",
+        "category": "Billing",
+        "title": "Refund Policy",
+        "keywords": ["refund", "money back"],
+        "content": "Refund requests within 14 days of purchase may be reviewed. Requests after 14 days require management approval. Refunds must not be promised before eligibility and approval are verified.",
+        "approved_reply": "Refund requests within 14 days of purchase may be reviewed. Requests after 14 days require management approval. Refund approval is not guaranteed."
+    },
+    {
+        "id": "KB002",
+        "category": "Technical",
+        "title": "Password Reset FAQ",
+        "keywords": ["password", "reset password"],
+        "content": "Customers can reset their password using the Forgot Password option on the login page. Never request a customer's password.",
+        "approved_reply": "You can reset your password using the Forgot Password option on the login page."
+    },
+    {
+        "id": "KB003",
+        "category": "Feedback",
+        "title": "Customer Feedback Policy",
+        "keywords": ["feedback", "suggestion", "feature"],
+        "content": "Thank customers for their suggestions and record their feedback. Do not promise future feature releases.",
+        "approved_reply": "Thank you for sharing your feedback. We appreciate your suggestions."
+    }
+]
